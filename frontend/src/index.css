@@ -1,0 +1,8 @@
+@import "tailwindcss";
+:root{--bg:#f3f6fb;--card:#fff;--ink:#0b1f3f;--line:#d5deeb;color-scheme:light}
+:root.dark{--bg:#081226;--card:#102040;--ink:#e8eefb;--line:#2a3d66;color-scheme:dark}
+body{background:var(--bg);color:var(--ink)}
+.card{@apply rounded-xl p-5 min-w-0;background:var(--card);border:1px solid var(--line)}
+input,select{@apply rounded-lg px-3 py-2 w-full;background:var(--card);border:1px solid var(--line)}
+button{@apply rounded-lg px-4 py-2 bg-blue-600 text-white cursor-pointer}
+label{@apply text-sm block}
